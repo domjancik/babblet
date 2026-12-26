@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Babblet is an open-source, local live translator for multilingual dinners, workshops, and small meetings.">
+  <meta name="theme-color" content="#f8f7ef">
+  <title>Babblet — A place for every language</title>
+  <link rel="stylesheet" href="site.css">
+  <link rel="icon" href="assets/bubble.svg" type="image/svg+xml">
+</head>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.68.08-.68 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.63 1.23 3.27.94.1-.73.39-1.23.71-1.51-2.5-.28-5.12-1.25-5.12-5.56 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.42.11-2.97 0 0 .94-.3 3.09 1.15a10.7 10.7 0 0 1 5.63 0c2.15-1.45 3.09-1.15 3.09-1.15.61 1.55.23 2.69.11 2.97.72.79 1.16 1.79 1.16 3.02 0 4.32-2.63 5.27-5.14 5.55.4.35.76 1.03.76 2.08v3.1c0 .3.2.65.77.54A11.25 11.25 0 0 0 12 .75Z"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="external" viewBox="0 0 24 24"><path d="M6 18 18 6M8 6h10v10"/></symbol>
+    <symbol id="mic" viewBox="0 0 24 24"><rect x="9" y="2.5" width="6" height="12" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2m-7 9v3m-4 0h8"/></symbol>
+    <symbol id="host" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="12" rx="2"/><path d="m4 16-2 4h20l-2-4M8 11l2-2 2 3 3-4 1 2"/></symbol>
+    <symbol id="reader" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="16" rx="3"/><path d="M12 4v16m-6-10h3m-3 4h3m6-4h3m-3 4h3"/></symbol>
+    <symbol id="spark" viewBox="0 0 24 24"><path d="M12 2c0 6-4 10-10 10 6 0 10 4 10 10 0-6 4-10 10-10-6 0-10-4-10-10Z"/></symbol>
+  </svg>
+
+  <header class="site-header">
+    <div class="wrap nav-bar">
+      <a class="brand" href="#top" aria-label="Babblet home">babblet</a>
+      <nav class="main-nav" aria-label="Main">
+        <a href="#how-it-works">How it works</a>
+        <a href="#reading">Reading views</a>
+      </nav>
+      <a class="nav-source" href="https://github.com/domjancik/babblet"><svg class="icon" aria-hidden="true"><use href="#github"/></svg> GitHub <svg class="icon out" aria-hidden="true"><use href="#external"/></svg></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="wrap hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> OPEN-SOURCE · LIVE TRANSLATION</p>
+        <h1 id="hero-title">A place for<br class="wide-break"> <em>every language.</em></h1>
+        <p class="hero-lede">Talk in the language that comes naturally. Read along in yours. Babblet brings live translation to multilingual dinners, workshops, and small meetings.</p>
+        <div class="actions">
+          <a class="button primary" href="#get-started">Get started <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <a class="button quiet" href="https://github.com/domjancik/babblet"><svg class="icon" aria-hidden="true"><use href="#github"/></svg> View source</a>
+        </div>
+        <p class="hero-note">Runs on your computer. No tablet required.</p>
+      </div>
+      <figure class="hero-figure">
+        <div class="stage">
+          <div class="orbit" aria-hidden="true"></div>
+          <span class="stage-tag"><span class="status-dot"></span> AT THE TABLE</span>
+          <svg class="icon stage-spark" aria-hidden="true"><use href="#spark"/></svg>
+          <div class="browser">
+            <div class="browser-bar" aria-hidden="true"><i></i><i></i><i></i><span>Babblet · Browser view</span></div>
+            <img src="assets/browser-view.webp" width="900" height="515" alt="Babblet’s browser interface showing a short dinner conversation in English and French.">
+          </div>
+          <span class="stage-note">Two languages, one conversation.</span>
+        </div>
+        <figcaption>01 <span></span> Babblet browser view · Synthetic conversation</figcaption>
+      </figure>
+    </section>
+
+    <section class="workflow" id="how-it-works" aria-labelledby="flow-title">
+      <div class="wrap section-space">
+        <p class="eyebrow"><span class="index">01</span> HOW IT WORKS</p>
+        <div class="section-intro">
+          <h2 id="flow-title">Keep talking.<br><em>Glance as needed.</em></h2>
+          <p>Babblet listens in the background and puts readable translations on the table. No one needs to pass around a phone or pause to ask for a translation.</p>
+        </div>
+        <ol class="flow-grid">
+          <li><div class="step-top"><span class="step-icon peach"><svg class="icon" aria-hidden="true"><use href="#mic"/></svg></span><span>01 / INPUT</span></div><h3>One microphone</h3><p>Choose a mic on the host computer so Babblet can hear the people at the table.</p></li>
+          <li><div class="step-top"><span class="step-icon mint"><svg class="icon" aria-hidden="true"><use href="#host"/></svg></span><span>02 / ON THE HOST</span></div><h3>Local recognition &amp; translation</h3><p>The host transcribes speech and translates it into the selected output languages. Inference stays on the computer.</p></li>
+          <li><div class="step-top"><span class="step-icon violet"><svg class="icon" aria-hidden="true"><use href="#reader"/></svg></span><span>03 / AT THE TABLE</span></div><h3>A shared reading surface</h3><p>Read in the host browser, on a nearby browser via opt-in read-only sharing, or on an optional reMarkable 2.</p></li>
+        </ol>
+        <aside class="draft-note"><svg class="icon" aria-hidden="true"><use href="#spark"/></svg><p><strong>Early drafts, same place on the page.</strong> During longer turns, draft translations can appear while someone is still speaking. A later pass can refine the text and update its translation in place.</p></aside>
+      </div>
+    </section>
+
+    <section class="wrap section-space" id="reading" aria-labelledby="reading-title">
+      <p class="eyebrow"><span class="index">02</span> READING VIEWS</p>
+      <h2 id="reading-title">Follow what <em>matters to you.</em></h2>
+      <div class="reading-grid">
+        <div class="focus-list">
+          <article><h3>Choose what gets translated</h3><p><strong>Translate from</strong> lets you limit which recognized languages produce translations. <strong>Expected speech</strong> hints guide recognition instead.</p></article>
+          <article><h3>Choose what you read</h3><p>Pick display languages separately, with up to six outputs from a catalog of 38. Keep the original-speech column alongside them, or tuck it away.</p></article>
+          <article><h3>Make room for each reader</h3><p>Clean view keeps controls out of the way. On the full browser and tablet interfaces, choose facing columns, stacked panels, or four individual panels. Each panel has its own language and can turn 180°.</p></article>
+        </div>
+        <figure class="tablet-figure">
+          <div class="tablet-stage">
+            <div class="tablet"><img src="assets/facing-readers.webp" width="1120" height="840" loading="lazy" alt="Synthetic rendering of the reMarkable 2 interface in facing-reader mode. The Hebrew panel is rotated 180 degrees for the person opposite the English reader."></div>
+          </div>
+          <figcaption>02 <span></span> reMarkable 2 interface · Synthetic rendering</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="setup" id="get-started" aria-labelledby="setup-title">
+      <div class="wrap section-space">
+        <p class="eyebrow"><span class="index">03</span> GET STARTED</p>
+        <div class="section-intro">
+          <h2 id="setup-title">Set a place<br> <em>for Babblet.</em></h2>
+          <p>Start with a Windows host, a microphone, and a browser. Install the models while online, then open <strong>Start → Babblet</strong> and choose the microphone and languages for your table.</p>
+        </div>
+        <div class="setup-grid">
+          <article class="setup-card">
+            <p class="setup-label">VALIDATED HOST</p>
+            <h3>Install on Windows</h3>
+            <p>Windows x64, an NVIDIA GPU with a current driver, Python 3.12, Git, and several GB of storage for models plus runtime space. Install the Microsoft Visual C++ x64 runtime if needed.</p>
+            <p class="compat">CPU-only hosts and other operating systems have not been validated.</p>
+            <a class="button light" href="https://github.com/domjancik/babblet#install-on-windows">Windows setup guide <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+          </article>
+          <article class="setup-card">
+            <p class="setup-label">OPTIONAL DISPLAY</p>
+            <h3>Add a reMarkable 2</h3>
+            <p>The native QML app is a display only. It was tested on reMarkable 2 firmware 3.29.0.153 with XOVI 0.3.3 and AppLoad 0.6.0. The Windows host still does the inference.</p>
+            <p class="compat">Other firmware versions and reMarkable Paper Pro have not been validated.</p>
+            <a class="button setup-outline" href="https://github.com/domjancik/babblet/blob/main/remarkable/INSTALL.md">Tablet installation guide <svg class="icon" aria-hidden="true"><use href="#external"/></svg></a>
+          </article>
+        </div>
+        <details class="stack">
+          <summary>What runs on the host?</summary>
+          <p>faster-whisper large-v3-turbo handles recognition, with optional ivrit.ai Hebrew refinement. Tencent Hy-MT2 1.8B Q8 or Q4 handles translation through llama.cpp. FastAPI serves the browser interface. Audio recording is off by default.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <a class="brand" href="#top" aria-label="Babblet home">babblet</a>
+    <p>Open-source software for a multilingual table.</p>
+    <a class="nav-source" href="https://github.com/domjancik/babblet"><svg class="icon" aria-hidden="true"><use href="#github"/></svg> GitHub</a>
+  </footer>
+</body>
+</html>
